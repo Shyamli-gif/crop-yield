@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Enter Crop Details</h2>
+<form method="POST">
+  <label>Crop Type:</label>
+  <input type="text" name="crop" required>
+
+  <label>State:</label>
+  <input type="text" name="state" required>
+
+  <label>Season:</label>
+  <input type="text" name="season" required>
+
+  <label>Year:</label>
+  <input type="number" name="year" value="2026" required>
+
+  <label>Soil Type:</label>
+  <input type="text" name="soil" required>
+
+  <label>Rainfall (mm):</label>
+  <input type="number" name="rainfall" required>
+
+  <label>Temperature (°C):</label>
+  <input type="number" name="temperature" required>
+
+  <label>Humidity (%):</label>
+  <input type="number" name="humidity" required>
+
+  <label>Fertilizer (kg/ha):</label>
+  <input type="number" name="fertilizer" required>
+
+  <label>Pesticide (kg/ha):</label>
+  <input type="number" name="pesticide" required>
+
+  <button type="submit">Predict Yield</button>
+</form>
+
+{% if result %}
+  <div class="result">{{ result }}</div>
+{% endif %}
+{% endblock %}

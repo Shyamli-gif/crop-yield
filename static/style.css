@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+header {
+  background: #2c7a7b;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem;
+  background: #e6fffa;
+}
+
+.features, .how-it-works {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+}
+
+.feature, .step {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 30%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+form label {
+  margin-top: 1rem;
+}
+
+form input, form button {
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+button {
+  background: #2c7a7b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #285e61;
+}
+
+.result {
+  margin-top: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
